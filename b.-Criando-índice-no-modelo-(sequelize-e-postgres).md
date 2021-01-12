@@ -1,4 +1,4 @@
-## Configurando o index no modelo sequelize (com postgres)
+## Configurando o índice no modelo sequelize (com postgres)
 
 Quando fiz a criação dos meus modelos, ainda não tinha aprendido sobre o uso de index em tabelas, por isso deixei essa configuração passar :confused:
 
