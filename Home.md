@@ -2,9 +2,13 @@
 
 Olá! 😄
 
-Eu sou a Malu e estou em um processo de transição de carreira para TI! Este é o meu primeiro projeto autoral, onde irei praticar o que estou estudando.
+Eu sou a Malu e este é o meu primeiro projeto autoral, onde irei praticar o que estou estudando em programação.
 
-Meu foco será aprimorar a minha capacidade de aprendizado, pesquisa e resolução de problemas. Gosto de escrever e aprendo melhor quando tento explicar o conteúdo para alguém, por isso irei documentar o meu processo de desenvolvimento e compartilhar alguns registros com base no que aprendi 😊
+Meu foco aqui é aprimorar a minha capacidade de aprendizado, pesquisa e resolução de problemas. Gosto de escrever e aprendo melhor quando tento explicar o conteúdo para alguém, por isso irei documentar o meu processo de desenvolvimento e compartilhar alguns registros com base no que aprendi 😊
+
+- Essas são as principais tecnologias que estou utilizando até o momento: node.js, sequelize, postgres, EJS e bootstrap!
+- Dentre as diversas bibliotecas do node.js, comento sobre algumas que estou utilizando: bcrypt, body-parser, cloudinary, connect-flash, dotenv, express, method-override, multer, multer-storage-cloudinary, nodemon, passport, uuid.
+
 
 No menu ao lado estão os meus textos e também aqui:
 
