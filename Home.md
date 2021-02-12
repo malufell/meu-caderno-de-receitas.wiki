@@ -1,14 +1,22 @@
-### Bem vindo ao projeto Meu Caderno de Receitas!
+### :wave: Bem vindo ao projeto Meu Caderno de Receitas! 
 
-Olá! 😄
+Olá! Eu sou a Malu e este é o meu primeiro projeto autoral, onde irei praticar o que estou estudando em programação.
 
-Eu sou a Malu e este é o meu primeiro projeto autoral, onde irei praticar o que estou estudando em programação.
+Veja o resultado: http://www.meucadernodereceitas.net/
 
-Meu foco aqui é aprimorar a minha capacidade de aprendizado, pesquisa e resolução de problemas. Gosto de escrever e aprendo melhor quando tento explicar o conteúdo para alguém, por isso irei documentar o meu processo de desenvolvimento e compartilhar alguns registros com base no que aprendi 😊
+Aproveite e cadastre-se para organizar suas receitas! :smile:
 
-- Essas são as principais tecnologias que estou utilizando até o momento: node.js, sequelize, postgres, EJS e bootstrap!
-- Dentre as diversas bibliotecas do node.js, comento sobre algumas que estou utilizando: bcrypt, body-parser, cloudinary, connect-flash, dotenv, express, method-override, multer, multer-storage-cloudinary, nodemon, passport, uuid.
+### :dart: Meu principal objetivo
 
+É muito legal desenvolver uma aplicação que atende uma necessidade real que eu tenho! Mas o meu foco aqui é aprimorar a minha capacidade de aprendizado, pesquisa e resolução de problemas. Gosto de escrever e aprendo melhor quando tento explicar o conteúdo para alguém, por isso irei documentar o meu processo de desenvolvimento e compartilhar alguns registros com base no que aprendi 😊
+
+### :computer: Tecnologias utilizadas 
+
+Estou utilizando até o momento: node.js, sequelize, postgres, EJS e bootstrap!
+
+Dentre as diversas bibliotecas do node.js, comento sobre algumas que estou utilizando: bcrypt, body-parser, cloudinary, connect-flash, dotenv, express, method-override, multer, multer-storage-cloudinary, nodemon, passport, uuid.
+
+### :books: Conteúdo 
 
 No menu ao lado estão os meus textos e também aqui:
 
