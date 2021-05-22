@@ -1,5 +1,3 @@
-## Como criar relacionamentos entre tabelas - Sequelize (many-to-many e one-to-many)
-
 Até o momento, tenho 3 tabelas no meu projeto: Usuários, Receitas e Categorias. Ao incluir um registro na tabela "Receitas", devo informar o ID de um usuário cadastrado na tabela "Usuários" e também selecionar as categorias da receita, conforme as opções da tabela "Categorias". Aí que entram as associações entre as tabelas, conforme abaixo:
 
 - a tabela "Usuários" tem um relacionamento de "um-para-muitos" (One-To-Many - :point_up: :hand:) com a tabela "Receitas"
